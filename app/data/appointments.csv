@@ -1,0 +1,4 @@
+appointment_id,patient_name,doctor_name,date,start_time,end_time,reason
+1,John Doe,Dr. Smith,2025-09-21,09:00,09:30,Checkup
+2,Jane Doe,Dr. Smith,2025-09-21,10:00,10:30,Consultation
+3,Jim Beam,Dr. Adams,2025-09-21,11:00,11:30,Follow-up
